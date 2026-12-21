@@ -1,6 +1,6 @@
 ## hi there! 👋
 
-just a 1st-year BSIT student from Bicol University. building projects and solving real-word problems are my go to habits.
+just a 1st-year BSIT student from Bicol University. building projects and solving real-word problems are my go-to habits.
 
 ## languages and tools 💻
 [![Languages](https://skillicons.dev/icons?i=c,swift,python)](https://skillicons.dev)
