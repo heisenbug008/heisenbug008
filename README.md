@@ -2,16 +2,16 @@
 
 just a 1st-year BSIT student from Bicol University. building projects and solving real-word problems are my go to habits.
 
-## Languages and Tools
+## languages and tools
 
-### Programming Languages
+### 💻 programming languages
 [![Languages](https://skillicons.dev/icons?i=c,swift,python)](https://skillicons.dev)
 
-### Web Development
+### 💻 web dev
 [![Web](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 
-### Development Tools
+### 💻 dev tools
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)](https://skillicons.dev)
 
-### Other Technologies
+### 💻 other techs
 [![Technologies](https://skillicons.dev/icons?i=arduino,mysql,docker)](https://skillicons.dev)
