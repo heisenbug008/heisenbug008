@@ -2,7 +2,7 @@
 
 just a 1st-year BSIT student from Bicol University. building projects and solving real-word problems are my go-to habits.
 
-## languages and tools 💻
+## tech stack 💻
 [![Languages](https://skillicons.dev/icons?i=c,python)](https://skillicons.dev)
 [![Web](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 [![Tools](https://skillicons.dev/icons?i=git,github,linux)](https://skillicons.dev)
