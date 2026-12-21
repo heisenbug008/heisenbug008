@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**heisenbug008/heisenbug008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year BS Information Technology student at Bicol University, currently focused on programming fundamentals and software development.
 
-Here are some ideas to get you started:
+## Languages and Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Programming Languages
+[![Languages](https://skillicons.dev/icons?i=c,swift,python)](https://skillicons.dev)
+
+### Web Development
+[![Web](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
+
+### Development Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)](https://skillicons.dev)
+
+### Other Technologies
+[![Technologies](https://skillicons.dev/icons?i=arduino,mysql,docker)](https://skillicons.dev)
