@@ -1,4 +1,4 @@
-## hi there 👋
+## hi there! 👋
 
 just a 1st-year BSIT student from Bicol University. building projects and solving real-word problems are my go to habits.
 
