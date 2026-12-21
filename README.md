@@ -1,6 +1,6 @@
-## Hi there 👋
+## hi there 👋
 
-I'm a first-year BS Information Technology student at Bicol University, currently focused on programming fundamentals and software development.
+just a 1st-year BSIT student from Bicol University. building projects and solving real-word problems are my go to habits.
 
 ## Languages and Tools
 
